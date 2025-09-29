@@ -1,0 +1,135 @@
+.loginContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background: #f3f4f6;
+}
+
+.loginForm {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #1B2C3F;
+}
+
+.inputField {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  margin-top: 6px;
+  background: #f9fafb;
+  transition: 0.2s ease;
+}
+
+.inputField:focus {
+  border-color: #2DBCA9;
+  /* border-color: #3b82f6; */
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.3);
+  background: #ffffff;
+}
+
+.submitBtn {
+  /* background: linear-gradient(135deg, #3b82f6, #2563eb); */
+  background: #2DBCA9;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.submitBtn:hover {
+  /* background: linear-gradient(135deg, #2563eb, #1d4ed8); */
+  background: #26A592;
+  transform: translateY(-2px) scale(1.02);
+}
+
+.formFooter {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
+
+.link {
+  /* color: #3b82f6; */
+  color: #2DBCA9;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+  color: #26A592;
+}
+
+.errorTextLogin {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 2px;
+  margin-bottom: 8px;
+}
+
+.errorTextpass{
+  color: red;
+  font-size: 0.9rem;
+  margin-top: -13px;
+  margin-bottom: 8px;
+}
+
+.passwordWrapper {
+  position: relative;
+}
+
+.eyeIcon {
+  position: absolute;
+  right: 10px;
+  top: 55%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+}
+
+.radioBtn{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* .labelGroup{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+} */
+
+/* .roleGroup {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 5px;
+} */
+
+/* .roleGroup input[type="radio"] {
+    accent-color: #007bff;
+    cursor: pointer;
+} */

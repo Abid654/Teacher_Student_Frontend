@@ -1,0 +1,111 @@
+.tableContainer {
+  width: 90%;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #111827;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.userTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  text-align: center;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.userTable th {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  font-weight: 600;
+  padding: 14px 16px;
+}
+
+.userTable td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.userTable tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.userTable tr:hover {
+  background-color: #e0f2fe;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.editBtn,
+.deleteBtn {
+  padding: 6px 14px;
+  margin: 0 3px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.25s ease-in-out;
+}
+
+.editBtn {
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+.editBtn:hover {
+  background-color: #2563eb;
+  transform: scale(1.05);
+}
+
+.deleteBtn {
+  background-color: #ef4444;
+  color: #fff;
+}
+
+.deleteBtn:hover {
+  background-color: #dc2626;
+  transform: scale(1.05);
+}
+
+@media screen and (max-width: 768px) {
+  .tableContainer {
+    padding: 20px;
+  }
+
+  .userTable th,
+  .userTable td {
+    padding: 10px 8px;
+    font-size: 0.85rem;
+  }
+
+  .editBtn,
+  .deleteBtn {
+    padding: 4px 10px;
+    font-size: 0.8rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .userTable th,
+  .userTable td {
+    padding: 8px 5px;
+    font-size: 0.75rem;
+  }
+
+  .editBtn,
+  .deleteBtn {
+    padding: 3px 8px;
+    font-size: 0.7rem;
+  }
+}

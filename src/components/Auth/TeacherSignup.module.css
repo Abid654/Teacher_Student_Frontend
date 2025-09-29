@@ -1,0 +1,255 @@
+/* form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  width: 100%;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  margin-top: 6px;
+  background: #f9fafb;
+  transition: 0.2s ease;
+}
+
+.input-field:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.3);
+  background: #ffffff;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  transform: translateY(-2px) scale(1.02);
+}
+
+.form-footer .link {
+  color: #3b82f6;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.form-footer .link:hover {
+  text-decoration: underline;
+}
+
+.error-text-signup {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: -8px;
+  margin-bottom: 8px;
+}
+
+.show-password {
+  display: flex;
+  margin: 10px 0;
+  gap: 5px;
+  align-items: center;
+
+}
+
+.show-password label {
+  display: flex;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+}
+
+.show-password input[type="checkbox"] {
+  accent-color: #3b82f6;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+ */
+
+
+.formContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh;
+  background: #f3f4f6;
+}
+
+.formCard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+}
+
+.heading {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #1B2C3F;
+}
+
+.formRow {
+  display: flex;
+  gap: 12px;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  width: 100%;
+}
+
+.inputField {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  margin-top: 6px;
+  background: #f9fafb;
+  transition: 0.2s ease;
+}
+
+.inputField:focus {
+  /* border-color: #3b82f6; */
+  background-color: #2DBCA9;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.3);
+  background: #ffffff;
+}
+
+.submitBtn {
+  /* background: linear-gradient(135deg, #3b82f6, #2563eb); */
+  background-color: #2DBCA9;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.submitBtn:hover {
+  /* background: linear-gradient(135deg, #2563eb, #1d4ed8); */
+  background-color: #26A592;
+  transform: translateY(-2px) scale(1.02);
+}
+
+.formFooter {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 5px;
+  color: #374151;
+}
+
+.link {
+  color: #2DBCA9;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+  color: #26A592;
+  /* background-color: #26A592; */
+}
+
+.errorText {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 5px;
+  margin-bottom: 8px; 
+}
+.errorTextPass {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: -15px;
+  margin-bottom: 5px; 
+}
+
+.showPassword {
+  display: flex;
+  margin: 10px 0;
+  gap: 5px;
+  align-items: center;
+}
+
+.showPassword label {
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+}
+
+/* .showPassword input[type="checkbox"] {
+  accent-color: #3b82f6;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+} */
+
+.passwordWrapper {
+  position: relative;
+}
+
+.eyeIcon {
+  position: absolute;
+  right: 12px;
+  top: 55%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  color: #374151;
+}

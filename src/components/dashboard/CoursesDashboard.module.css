@@ -1,0 +1,150 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  background-color: #f0f4f8;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* width: 85%; */
+}
+
+/* Form styling */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 360px;
+  padding: 25px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #374151;
+}
+
+.input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 5px rgba(59, 130, 246, 0.5);
+}
+
+.error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: -6px;
+  margin-bottom: 4px;
+}
+
+/* Buttons */
+.button {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #3b82f6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background-color: #2563eb;
+}
+
+.cancelBtn {
+  padding: 10px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 6px;
+  background-color: #f87171;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cancelBtn:hover {
+  background-color: #dc2626;
+}
+
+/* Table styling */
+.table {
+  width: 90%;
+  max-width: 900px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.table th,
+.table td {
+  padding: 12px 15px;
+  text-align: center;
+  
+}
+
+.table th {
+  background-color: #1B2C3F;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid #505052;
+}
+
+.table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.editBtn {
+  padding: 6px 10px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 5px;
+  background-color: #fbbf24;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.editBtn:hover {
+  background-color: #f59e0b;
+}
+
+.deleteBtn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ef4444;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.deleteBtn:hover {
+  background-color: #dc2626;
+}

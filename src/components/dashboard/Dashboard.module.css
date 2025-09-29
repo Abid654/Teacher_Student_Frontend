@@ -1,0 +1,221 @@
+/* Container */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: #f0f4f8;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-top: 3rem;
+}
+
+/* Form styling */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 380px;
+  padding: 30px 25px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  margin-bottom: 35px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* .form:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+} */
+
+.heading {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+/* Labels and Inputs */
+.label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #374151;
+}
+
+.input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.3);
+}
+
+.error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: -4px;
+}
+
+/* Buttons */
+.button, .cancelBtn {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button {
+  /* background: linear-gradient(90deg, #3b82f6, #2563eb); */
+  background: #2DBCA9;
+  color: white;
+  font-size: 15px;
+}
+
+.button:hover {
+  /* background: linear-gradient(90deg, #2563eb, #1e40af); */
+  background: #26A592;
+  transform: translateY(-2px);
+}
+
+.cancelBtn {
+  background-color: #ef4444;
+  color: white;
+  font-size: 14px;
+}
+
+.cancelBtn:hover {
+  background-color: #dc2626;
+  transform: translateY(-2px);
+}
+
+/* Table styling */
+.table {
+  width: 95%;
+  max-width: 1000px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.table th,
+.table td {
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.table th {
+  background-color: #1B2C3F;
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Action Buttons */
+.editBtn, .deleteBtn {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.editBtn {
+  background-color: #2DBCA9;
+  color: white;
+  /* margin-right: 10px; */
+}
+
+.editBtn:hover {
+  background-color: #26A592;
+  transform: translateY(-1px);
+}
+
+.deleteBtn {
+  background-color: #ef4444;
+  color: white;
+}
+
+.deleteBtn:hover {
+  background-color: #dc2626;
+  transform: translateY(-1px);
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 8px;
+}
+
+.pageButton {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #1B2C3F; /* dark blue */
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pageButton:hover:not(:disabled) {
+  background: #2DBCA9; /* lighter blue on hover */
+}
+
+.pageButton:disabled {
+  background: #9ca3af; /* grey when disabled */
+  cursor: not-allowed;
+}
+
+.activePage {
+  background: #2DBCA9; /* active blue */
+  font-weight: bold;
+  transform: scale(1.05);
+}
+
+
+
+.actionButtons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; 
+}
+
+.searchInput {
+  width: 90%;
+  padding: 5px;
+  margin-top: 5px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  color: #000; /* Ensure text is visible */
+  background: #fff; /* White background for clarity */
+}
+
+
+.searchInput:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 4px rgba(59, 130, 246, 0.4);
+}

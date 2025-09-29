@@ -1,0 +1,198 @@
+/* * {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  margin: 0 auto;
+  padding: 50px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #111827;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+} */
+
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  background: #111827;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #3b82f6;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 16px;
+}
+
+.btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* .signup-btn {
+  background: #3b82f6;
+  color: white;
+} */
+
+/* .signup-btn:hover {
+  background: #2563eb;
+  transform: scale(1.05);
+} */
+
+.login-btn,
+.signup-btn {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+.login-btn:hover,
+.signup-btn:hover {
+  background: #fff;
+  color: #111827;
+  transform: scale(1.05);
+}
+
+/* Form Containers */
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px); /* subtract navbar height */
+  padding: 20px;
+}
+
+.form-card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  margin-top: 6px;
+  background: #f9fafb;
+  transition: 0.2s ease;
+}
+
+.input-field:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.3);
+  background: #ffffff;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  transform: translateY(-2px) scale(1.02);
+}
+
+/* General toaster container  */
+/* .toast {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}  */
+
+/* Success toast */
+.toast-success {
+  background-color: #4caf50 !important; 
+ color: white !important;
+  border-radius: 8px;
+  padding: 10px 16px;
+}  
+
+/* Error toast */
+.toast-error {
+  background-color: #f44336 !important; 
+ color: white !important;
+  border-radius: 8px;
+  padding: 10px 16px; 
+}
+
+.dashboard-container {
+  display: flex;
+  min-height: 100vh; /* full height */
+  background-color: #f0f4f8;
+}
+
+.dashboard-container > aside {
+  /* assuming your sidebar is <aside> or <div> */
+  width: 250px; /* sidebar width */
+  background-color: #1e3a8a;
+}
+
+.dashboard-container > main {
+  flex: 1; /* take remaining space */
+  padding: 20px;
+}
